@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "WIRE: a human-annotated resource for multimodal image retrieval. Release tables and the toolkit that rebuilds the dataset from public sources."
 requires-python = ">=3.12"
 dependencies = [
-    "pyarrow>=17",
+    "pyarrow>=26.0.1",
     "datasets>=3.0",
     "huggingface_hub>=0.30",
     "aiohttp>=3.10",
